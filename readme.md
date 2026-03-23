@@ -265,13 +265,13 @@ Bye
 D:\CV(2026)\containers05>docker exec wordpress_site cat /var/www/html/wordpress/wp-config.php > files\wp-config.php
 
 ```
-Отредактировал `Dockerfile`, добавив строку после копирования других конфигураций:
+Отредактировала `Dockerfile`, добавив строку после копирования других конфигураций:
 
 ```
 COPY files/wp-config.php /var/www/html/wordpress/wp-config.php
 ```
 
-Затем пересобрал образ и перезапустил контейнер.
+Затем пересобрала образ и перезапустила контейнер.
 
 #### Итог
 
